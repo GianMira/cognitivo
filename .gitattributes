@@ -1,0 +1,14 @@
+# Padroniza quebras de linha POSIX (LF) entre WSL2 e Ubuntu nativo
+* text=auto eol=lf
+
+# Arquivos binários
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.svg text eol=lf

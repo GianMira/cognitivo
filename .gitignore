@@ -1,0 +1,27 @@
+# Builds e saídas geradas
+build/
+dist/
+output/
+*.pdf
+
+# Variáveis de ambiente locais
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Sistema operacional / Windows-WSL / Editores
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/settings.local.json
