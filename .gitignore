@@ -4,9 +4,10 @@ dist/
 output/
 *.pdf
 
-# Variáveis de ambiente locais
+# Variáveis de ambiente locais e anotações privadas de avaliação
 .env
 .env.local
+feedback/
 
 # Python
 __pycache__/

@@ -221,6 +221,41 @@ details.day-card[open] .chev { transform: rotate(90deg); }
 
 .keypoints li { margin-bottom: 4px; }
 
+.guide-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--secondary);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 24px;
+}
+
+.guide-card h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  margin: 0 0 10px;
+  color: var(--ink);
+}
+
+.guide-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+
+.guide-list li {
+  margin-bottom: 8px;
+}
+
+.guide-list li:last-child {
+  margin-bottom: 0;
+}
+
+.guide-list strong {
+  color: var(--primary);
+}
+
 footer {
   margin-top: 40px;
   text-align: center;

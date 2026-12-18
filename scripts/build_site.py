@@ -236,6 +236,41 @@ details.day-card[open] .chev { transform: rotate(90deg); }
 
 .keypoints li { margin-bottom: 4px; }
 
+.guide-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--secondary);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 24px;
+}
+
+.guide-card h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  margin: 0 0 10px;
+  color: var(--ink);
+}
+
+.guide-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+
+.guide-list li {
+  margin-bottom: 8px;
+}
+
+.guide-list li:last-child {
+  margin-bottom: 0;
+}
+
+.guide-list strong {
+  color: var(--primary);
+}
+
 footer {
   margin-top: 40px;
   text-align: center;
@@ -420,6 +455,17 @@ def render_index_page(semanas: list[dict]) -> str:
       <h1>Solucionário Comentado</h1>
       <p class="subtitle">{dest_line} Escolha a semana do seu caderno para conferir as resoluções comentadas e os pontos-chave de autocorreção.</p>
     </header>
+
+    <section class="guide-card" aria-label="Como aproveitar seu caderno">
+      <p class="kicker">Antes de começar</p>
+      <h2>Como aproveitar seu caderno</h2>
+      <ul class="guide-list">
+        <li><strong>Cantinho tranquilo e sem celular:</strong> escolha um lugar confortável e bem iluminado. Deixe o celular longe ou virado para baixo durante os 10 a 15 minutos — ele só entra no final, para ler o QR Code.</li>
+        <li><strong>Um dia por vez, no seu ritmo:</strong> não há cronômetro nem clima de prova. Se algum dia não der para fazer, tudo bem — siga no próximo sem precisar fazer dois dias juntos para compensar.</li>
+        <li><strong>Feche a sessão com calma:</strong> coloque a data no topo, faça as duas páginas, marque o termômetro (<em>Como foi hoje?</em>) e então abra o solucionário do dia para conferir.</li>
+        <li><strong>Se uma resposta não bater:</strong> não precisa apagar nem reescrever tudo. Leia o comentário com curiosidade e, se quiser, puxe apenas uma setinha ao lado com o ajuste — ou sublinhe no texto o detalhe que passou batido. Nas questões abertas, basta conferir os pontos-chave esperados.</li>
+      </ul>
+    </section>
 
     {''.join(cards)}
 
