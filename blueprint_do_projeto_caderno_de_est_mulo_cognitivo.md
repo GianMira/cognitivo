@@ -34,13 +34,15 @@ O universo das corridas servirá como tempero motivador (proporção sugerida: *
 
 * **Formato físico:** Caderno **A5** impresso em casa (PDF gerado pelo projeto).
 
-* **Unidade semanal:** Livreto de **12 páginas A5** (3 folhas A4 impressas frente e verso, dobradas ao meio e grampeadas):
+* **Unidade semanal:** Caderno de **12 páginas A5** impresso em **3 folhas A4 (paisagem, frente e verso)** usando imposição **cut-and-stack (cortar ao meio e empilhar, sem dobrar)** — 2 páginas A5 por lado do A4, cortadas ao centro (148,5 mm) e empilhadas (pilha esquerda sobre pilha direita) para encadernação/grampeamento lateral:
 
   * Página 1: Capa semanal.
 
-  * Páginas 2 a 11: 5 sessões diárias (2 páginas A5 por dia — frente e verso).
+  * Páginas 2 a 11: 5 sessões diárias (2 páginas A5 por dia — abrindo lado a lado em página esquerda + página direita).
 
   * Página 12: Fechamento semanal / contracapa com QR Code geral (ou QR Code individual no rodapé de cada dia).
+
+  * **Margens espelhadas:** Margem interna (lombada) mais larga nas páginas ímpares (esquerda) e pares (direita) para comportar espiral/grampo lateral sem cobrir pautas ou textos.
 
 * **Ergonomia visual:**
 
@@ -122,13 +124,16 @@ O universo das corridas servirá como tempero motivador (proporção sugerida: *
 
 * **Conteúdo estruturado:** Arquivos `YAML` ou `Markdown` por semana/dia (separa o conteúdo pedagógico do layout visual, facilitando a criação de novas semanas).
 
-* **Geração de PDF A5:**
+* **Geração de PDF A5 (definida):**
 
-  * *Opção A (Web-based):* Templates **HTML + CSS (`@page { size: A5; }`)** renderizados para PDF via **WeasyPrint** (Python) ou **Playwright/Puppeteer** (Node.js).
+  * **Typst** (binário leve, ultra-rápido no Linux e excelente para diagramação de cadernos A5 com fontes versionadas em `assets/fonts/`).
 
-  * *Opção B (Tipografia pura):* **Typst** (binário leve, ultra-rápido no Linux e excelente para diagramação de cadernos).
-
-  * *Imposição de livreto (Booklet):* Script simples (ex: `pdfbook2` ou Python com `pypdf`) para reordenar as 12 páginas A5 em 3 folhas A4 frente e verso prontas para dobrar e grampear.
+  * **Imposição cut-and-stack (A4 → A5):** Script Python (`scripts/impose_cutstack.py` com `pypdf`) que distribui as 12 páginas A5 em 3 folhas A4 paisagem frente e verso (com marcas discretas de corte central em 148,5 mm):
+    * Folha 1: frente `[1 | 7]` · verso `[8 | 2]`
+    * Folha 2: frente `[3 | 9]` · verso `[10 | 4]`
+    * Folha 3: frente `[5 | 11]` · verso `[12 | 6]`
+    * *(Padrão duplex: virar na borda curta / short-edge; opção `--duplex long` disponível se necessário).*
+    * Ao cortar ao meio e colocar a pilha esquerda sobre a direita, as 6 folhas A5 ficam na ordem exata `1..12`.
 
 * **Solucionário Online:**
 

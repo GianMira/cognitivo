@@ -1,0 +1,252 @@
+slug: semana-00-teste-impressao
+programa: Caderno de Estímulo Cognitivo · Piloto A5
+titulo: Semana 00 (Protótipo)
+subtitulo: Teste de Impressão e Calibragem Visual
+mensagem_capa: >
+  Este caderno-teste foi preparado para validar o conforto da leitura, o espaçamento
+  das pautas de escrita à mão (8,5 mm), as margens de lombada e o corte A4 → A5.
+arco_narrativo: >
+  Asics Golden Run (11/05/2027) → La Misión 35k (13/08/2027) → UTMB Paraty 35k (25/09/2027)
+
+dias:
+  - numero: 1
+    dia_semana: Segunda-feira
+    dia_curto: Seg
+    titulo: Mochila Pronta e Ritmo de Chegada
+    aquecimento:
+      titulo: Olho Vivo
+      duracao: 2–3 min
+      enunciado: >
+        Antes de sair para uma trilha de domingo, confira a lista de itens obrigatórios
+        abaixo. Um item apareceu repetido por engano e um item essencial para hidratação
+        está faltando.
+      visual:
+        tipo: checklist
+        titulo: Conferência da mochila de trilha
+        itens:
+          - Apito de emergência
+          - Corta-vento leve
+          - Lanterna frontal
+          - Manta térmica
+          - Corta-vento leve
+          - Documento com foto
+      pergunta: "Qual item repetiu e o que você colocaria para hidratação?"
+      linhas: 2
+    leitura:
+      titulo: Leitura e Escrita Guiada
+      duracao: 5–6 min
+      titulo_texto: "O segredo do treino progressivo"
+      texto: >
+        No treino progressivo, a primeira parte costuma parecer fácil demais — e é exatamente
+        essa a ideia. Começar em ritmo confortável aquece as articulações, organiza a respiração
+        e guarda energia para os quilômetros finais, quando o ritmo sobe aos poucos. Quem larga
+        rápido demais sente o cansaço cedo e perde a chance de terminar forte. Na corrida e na
+        rotina, controlar a pressa no início costuma render um final muito mais prazeroso.
+      perguntas:
+        - enunciado: "Por que a primeira parte do treino progressivo deve ser confortável?"
+          linhas: 2
+        - enunciado: "Em qual momento do seu dia começar sem pressa também faz diferença?"
+          linhas: 2
+    raciocinio:
+      titulo: Na Ponta do Lápis
+      duracao: 5–6 min
+      contexto: >
+        Você e seu marido marcaram um treino de rua pela manhã: 10 minutos de aquecimento
+        caminhando, 35 minutos de corrida leve e 10 minutos de alongamento na volta à calma.
+      itens:
+        - rotulo: "a)"
+          enunciado: "Qual será a duração total do treino, em minutos?"
+          linhas: 2
+        - rotulo: "b)"
+          enunciado: "Se vocês saírem de casa às 6h25, a que horas terminarão o alongamento?"
+          caixa_rascunho: true
+          altura_caixa_mm: 26
+          linhas: 2
+
+  - numero: 2
+    dia_semana: Terça-feira
+    dia_curto: Ter
+    titulo: Sequências e Manhã Organizada
+    aquecimento:
+      titulo: Olho Vivo
+      duracao: 2–3 min
+      enunciado: "Observe o padrão numérico abaixo e descubra o próximo número da sequência:"
+      visual:
+        tipo: sequencia
+        itens: ["4", "9", "14", "19", "24", "?"]
+      pergunta: "Qual número completa o último quadro e qual foi a regra?"
+      linhas: 2
+    leitura:
+      titulo: Leitura e Escrita Guiada
+      duracao: 5–6 min
+      titulo_texto: "Aviso da entrega de kits"
+      texto: >
+        A retirada do kit da prova acontecerá na sexta-feira, das 10h às 20h, e no sábado,
+        das 9h às 16h, no ginásio municipal. Para retirar o número de peito e o chip, basta
+        apresentar documento oficial com foto. Caso outra pessoa faça a retirada, é preciso
+        levar cópia do documento da atleta inscrita e um bilhete simples assinado por ela.
+        Não haverá entrega de kits no domingo, dia da largada.
+      perguntas:
+        - enunciado: "Em uma frase curta, o que alguém precisa levar para retirar o kit por você?"
+          linhas: 2
+        - enunciado: "Quem deixar para buscar o kit no domingo conseguirá correr com o chip? Por quê?"
+          linhas: 2
+    raciocinio:
+      titulo: Na Ponta do Lápis
+      duracao: 5–6 min
+      contexto: >
+        Na quarta-feira de manhã você tem três compromissos: treino de força (50 min),
+        passar na feira (35 min) e tomar café com calma em casa (25 min). O almoço será às 12h00.
+      itens:
+        - rotulo: "a)"
+          enunciado: "Quanto tempo os três compromissos somam juntos (em horas e minutos)?"
+          caixa_rascunho: true
+          altura_caixa_mm: 22
+          linhas: 2
+        - rotulo: "b)"
+          enunciado: "Se você começar às 8h30, em que ordem prefere encaixar os três até o meio-dia?"
+          linhas: 3
+
+  - numero: 3
+    dia_semana: Quarta-feira
+    dia_curto: Qua
+    titulo: Detalhes do Cotidiano
+    aquecimento:
+      titulo: Olho Vivo
+      duracao: 2–3 min
+      enunciado: "Observe os cinco itens abaixo. Qual deles menos combina com os demais?"
+      visual:
+        tipo: cartoes
+        itens: ["Tênis", "Meia", "Viseira", "Garrafa", "Geladeira"]
+      pergunta: "Escreva o item diferente e o motivo:"
+      linhas: 2
+    leitura:
+      titulo: Leitura e Escrita Guiada
+      duracao: 5–6 min
+      titulo_texto: "O bairro antes das sete"
+      texto: >
+        Quem sai para caminhar ou correr antes das sete da manhã conhece uma cidade diferente.
+        A padaria acende as luzes antes de abrir a porta, o cheiro de pão quente alcança a
+        esquina e o silêncio permite ouvir pássaros que desaparecem no barulho do trânsito.
+        Mesmo passando pela mesma rua todos os dias, sempre há um jardim florindo ou um detalhe
+        na fachada que só aparece para quem está olhando para fora — e não para o celular.
+      perguntas:
+        - enunciado: "Cite dois sinais da manhã mencionados no texto."
+          linhas: 2
+        - enunciado: "Qual detalhe do seu bairro ou da sua rota de treino você mais gosta de observar?"
+          linhas: 2
+    raciocinio:
+      titulo: Na Ponta do Lápis
+      duracao: 5–6 min
+      contexto: >
+        No mercado, o mesmo pacote de aveia aparece em duas opções de embalagem:
+      visual:
+        tipo: tabela
+        colunas: ["Opção", "Peso", "Preço"]
+        linhas:
+          - ["Embalagem A", "250 g", "R$ 6,50"]
+          - ["Embalagem B", "500 g", "R$ 11,80"]
+      itens:
+        - rotulo: "a)"
+          enunciado: "Quanto custariam dois pacotes da Embalagem A (totalizando 500 g)?"
+          linhas: 2
+        - rotulo: "b)"
+          enunciado: "Qual opção sai mais em conta e qual é a economia em reais?"
+          caixa_rascunho: true
+          altura_caixa_mm: 22
+          linhas: 2
+
+  - numero: 4
+    dia_semana: Quinta-feira
+    dia_curto: Qui
+    titulo: Leitura de Tabela e Tempo
+    aquecimento:
+      titulo: Olho Vivo
+      duracao: 2–3 min
+      enunciado: "Conte quantas vezes a letra R aparece na grade abaixo (sem riscar antes de contar uma primeira vez):"
+      visual:
+        tipo: grade
+        linhas:
+          - ["R", "P", "B", "R", "K", "P"]
+          - ["B", "R", "P", "K", "R", "B"]
+          - ["P", "K", "R", "B", "P", "R"]
+      pergunta: "Total de letras R encontradas:"
+      linhas: 1
+    leitura:
+      titulo: Leitura e Escrita Guiada
+      duracao: 5–6 min
+      visual:
+        tipo: tabela
+        colunas: ["Horário", "Temperatura", "Chuva", "Vento"]
+        linhas:
+          - ["06h00", "17 °C", "10%", "Fraco"]
+          - ["09h00", "22 °C", "20%", "Moderado"]
+          - ["12h00", "27 °C", "65%", "Moderado"]
+          - ["15h00", "24 °C", "80%", "Forte"]
+      perguntas:
+        - enunciado: "Qual horário da tabela parece melhor para um treino ao ar livre? Por quê?"
+          linhas: 2
+        - enunciado: "Qual é a diferença de temperatura entre 06h00 e 12h00?"
+          linhas: 2
+    raciocinio:
+      titulo: Na Ponta do Lápis
+      duracao: 5–6 min
+      contexto: >
+        Em um treino leve de 6 km, você manteve o ritmo constante de 7 minutos por quilômetro.
+      itens:
+        - rotulo: "a)"
+          enunciado: "Quantos minutos duraram os 6 km de corrida?"
+          linhas: 2
+        - rotulo: "b)"
+          enunciado: "Se na metade do percurso você fez uma pausa de 3 minutos para beber água, qual foi o tempo total da saída?"
+          caixa_rascunho: true
+          altura_caixa_mm: 24
+          linhas: 2
+
+  - numero: 5
+    dia_semana: Sexta-feira
+    dia_curto: Sex
+    titulo: Memória e Fechamento da Semana
+    aquecimento:
+      titulo: Olho Vivo
+      duracao: 2–3 min
+      enunciado: >
+        Leia com atenção os cinco itens abaixo por 20 segundos, cubra a caixa com a mão
+        e tente escrevê-los nas linhas logo abaixo:
+      visual:
+        tipo: cartoes
+        itens: ["Maçã", "Boné", "Trilha", "Relógio", "Café"]
+      pergunta: "Escreva os itens que você lembrou (na ordem que vier à cabeça):"
+      linhas: 2
+    leitura:
+      titulo: Leitura e Escrita Guiada
+      duracao: 5–6 min
+      titulo_texto: "Pequenas pausas que constroem constância"
+      texto: >
+        Construir um hábito não exige dias perfeitos; exige voltar no dia seguinte com
+        curiosidade. Escrever à mão por alguns minutos desacelera o pensamento, dá forma às
+        ideias e lembra o cérebro de que ele sabe sustentar a atenção sem pressa.
+      perguntas:
+        - enunciado: "Escreva três pequenas coisas que você observou ao seu redor nesta semana:"
+          linhas: 4
+    raciocinio:
+      titulo: Na Ponta do Lápis
+      duracao: 5–6 min
+      contexto: >
+        Quatro amigas (Ana, Bia, Carla e Diana) participaram de uma corrida de 5 km.
+        Use as pistas para descobrir a ordem de chegada:
+      visual:
+        tipo: checklist
+        titulo: Pistas da chegada
+        itens:
+          - "Bia chegou antes de Carla."
+          - "Ana chegou em primeiro lugar."
+          - "Diana chegou logo depois de Carla."
+          - "Ninguém empatou."
+      itens:
+        - rotulo: "a)"
+          enunciado: "Escreva a ordem completa de chegada (1º ao 4º lugar):"
+          linhas: 2
+        - rotulo: "b)"
+          enunciado: "Quem chegou em terceiro lugar?"
+          linhas: 2
