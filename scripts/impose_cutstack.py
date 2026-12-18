@@ -15,11 +15,12 @@ Fluxo físico (sem dobrar):
 from __future__ import annotations
 
 import argparse
+import io
 import math
 from pathlib import Path
 
+import typst
 from pypdf import PageObject, PdfReader, PdfWriter, Transformation
-from pypdf.generic import ArrayObject, DecodedStreamObject, NameObject
 
 # Dimensões exatas em PostScript points (1 mm = 72 / 25.4 pt)
 MM_TO_PT = 72.0 / 25.4
@@ -27,30 +28,22 @@ A4_W = 297.0 * MM_TO_PT  # 841.8898 pt (paisagem)
 A4_H = 210.0 * MM_TO_PT  # 595.2756 pt
 HALF_W = A4_W / 2.0      # 148.5 mm = 420.9449 pt
 
+CUT_MARKS_TYPST = """
+#set page(width: 297mm, height: 210mm, margin: 0mm, fill: none)
+#place(top + left, dx: 148.5mm, dy: 0mm)[
+  #line(angle: 90deg, length: 5mm, stroke: 0.45pt + luma(140))
+]
+#place(bottom + left, dx: 148.5mm, dy: 0mm)[
+  #line(angle: 90deg, length: 5mm, stroke: 0.45pt + luma(140))
+]
+""".strip()
 
-def add_cut_marks(page: PageObject, writer: PdfWriter) -> None:
-    """Adiciona marcas discretas de corte central (topo e base, 5 mm) fora da área útil."""
-    mark_len = 5.0 * MM_TO_PT
-    x = HALF_W
-    # Cinza médio discreto, traço fino de 0.4 pt
-    commands = (
-        f"q 0.55 G 0.4 w "
-        f"{x:.3f} 0 m {x:.3f} {mark_len:.3f} l S "
-        f"{x:.3f} {A4_H - mark_len:.3f} m {x:.3f} {A4_H:.3f} l S "
-        f"Q\n"
-    ).encode("ascii")
 
-    stream = DecodedStreamObject()
-    stream.set_data(commands)
-    stream_ref = writer._add_object(stream)
-    if "/Contents" in page:
-        existing = page["/Contents"]
-        if isinstance(existing, ArrayObject):
-            existing.append(stream_ref)
-        else:
-            page[NameObject("/Contents")] = ArrayObject([existing, stream_ref])
-    else:
-        page[NameObject("/Contents")] = stream_ref
+def make_cut_marks_page() -> PageObject:
+    """Compila uma folha A4 transparente com marcas discretas de corte central em 148,5 mm."""
+    pdf_bytes = typst.compile(CUT_MARKS_TYPST.encode("utf-8"))
+    overlay_reader = PdfReader(io.BytesIO(pdf_bytes))
+    return overlay_reader.pages[0]
 
 
 def place_page(
@@ -127,16 +120,19 @@ def impose_cutstack(
     def get_page(page_num: int) -> PageObject | None:
         return reader.pages[page_num - 1] if 1 <= page_num <= num_pages else None
 
+    cut_marks_overlay = make_cut_marks_page() if cut_marks else None
+
     writer = PdfWriter()
+    writer.pdf_header = reader.pdf_header or "%PDF-1.7"
 
     for entry in plan:
         # Frente da folha A4
         front = PageObject.create_blank_page(width=A4_W, height=A4_H)
         place_page(front, get_page(entry["front"][0]), "left", rotate_180=False)
         place_page(front, get_page(entry["front"][1]), "right", rotate_180=False)
-        out_front = writer.add_page(front)
-        if cut_marks:
-            add_cut_marks(out_front, writer)
+        if cut_marks_overlay is not None:
+            front.merge_page(cut_marks_overlay)
+        writer.add_page(front)
 
         # Verso da folha A4
         back = PageObject.create_blank_page(width=A4_W, height=A4_H)
@@ -152,9 +148,9 @@ def impose_cutstack(
             "right",
             rotate_180=entry["back_rotate_180"],
         )
-        out_back = writer.add_page(back)
-        if cut_marks:
-            add_cut_marks(out_back, writer)
+        if cut_marks_overlay is not None:
+            back.merge_page(cut_marks_overlay)
+        writer.add_page(back)
 
     output_pdf.parent.mkdir(parents=True, exist_ok=True)
     with output_pdf.open("wb") as f:
