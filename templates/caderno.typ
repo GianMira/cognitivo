@@ -1,18 +1,18 @@
 // Template editorial A5 — Caderno de Estímulo Cognitivo
 // Compilado com --ignore-system-fonts e assets/fonts/ (IBM Plex Sans, Serif, Mono)
 
-#let data-path = sys.inputs.at("data", default: "/content/semana-00-teste-impressao.yaml")
+#let data-path = sys.inputs.at("data", default: "/content/semana-01.yaml")
 #let qr-dir = sys.inputs.at("qr_dir", default: "/build/qr")
 #let semana = yaml(data-path)
 
-// Paleta editorial (legível tanto em cores quanto em preto e branco)
+// Paleta editorial (pensada para ficar bonita em cores e nítida em preto e branco)
 #let cor-tinta = rgb("#1F2421")
-#let cor-primaria = rgb("#2D5A43")     // verde trilha
-#let cor-secundaria = rgb("#9A5B2F")   // terracota suave
-#let cor-suave = rgb("#5E6660")        // texto secundário
-#let cor-fundo-caixa = rgb("#F5F3EE")  // papel areia muito claro
-#let cor-borda = rgb("#D6D1C7")        // divisórias discretas
-#let cor-pauta = rgb("#BEB8AD")        // linhas de escrita (8,5 mm)
+#let cor-primaria = rgb("#2D5A43")       // verde trilha
+#let cor-secundaria = rgb("#9A5B2F")     // terracota suave
+#let cor-suave = rgb("#5E6660")          // texto secundário
+#let cor-fundo-caixa = rgb("#F5F3EE")    // papel areia muito claro
+#let cor-borda = rgb("#D6D1C7")          // divisórias discretas
+#let cor-pauta = rgb("#BEB8AD")          // linhas de escrita (8,5 mm)
 
 // Configuração global da página A5 com margens espelhadas para lombada lateral
 #set page(
@@ -35,7 +35,9 @@
   justify: false,
 )
 
-// Helpers de componentes pedagógicos
+// =====================================================================
+// HELPERS VISUAIS E PEDAGÓGICOS
+// =====================================================================
 
 #let pautas(linhas: 3, altura: 8.5mm) = {
   block(breakable: false, above: 1.5mm, below: 2mm, width: 100%)[
@@ -59,6 +61,49 @@
     radius: 0.6mm,
     baseline: 15%,
   )
+}
+
+#let arte-topografica() = {
+  // Curvas de nível minimalistas no canto superior direito da capa
+  place(top + right, dx: 12mm, dy: -11.5mm)[
+    #box(width: 62mm, height: 50mm)[
+      #place(top + left)[
+        #curve(
+          stroke: 0.65pt + cor-primaria.transparentize(72%),
+          curve.move((18mm, 0mm)),
+          curve.cubic((24mm, 12mm), (40mm, 17mm), (62mm, 15mm)),
+        )
+      ]
+      #place(top + left)[
+        #curve(
+          stroke: 0.65pt + cor-primaria.transparentize(78%),
+          curve.move((10mm, 0mm)),
+          curve.cubic((18mm, 19mm), (38mm, 26mm), (62mm, 24mm)),
+        )
+      ]
+      #place(top + left)[
+        #curve(
+          stroke: 0.65pt + cor-primaria.transparentize(84%),
+          curve.move((4mm, 4mm)),
+          curve.cubic((16mm, 26mm), (40mm, 34mm), (62mm, 32mm)),
+        )
+      ]
+      #place(top + left)[
+        #curve(
+          stroke: 0.6pt + cor-primaria.transparentize(88%),
+          curve.move((2mm, 14mm)),
+          curve.cubic((16mm, 34mm), (42mm, 42mm), (62mm, 40mm)),
+        )
+      ]
+      #place(top + left)[
+        #curve(
+          stroke: (paint: cor-secundaria.transparentize(48%), thickness: 0.9pt, dash: "densely-dashed"),
+          curve.move((28mm, 0mm)),
+          curve.cubic((33mm, 9mm), (46mm, 12mm), (62mm, 9mm)),
+        )
+      ]
+    ]
+  ]
 }
 
 #let cabecalho-dia(dia) = {
@@ -96,7 +141,7 @@
   )
   v(1mm)
   line(length: 100%, stroke: 0.5pt + cor-borda)
-  v(2.5mm)
+  v(2.2mm)
 }
 
 #let titulo-secao(numero, titulo, duracao) = {
@@ -127,10 +172,10 @@
       width: 100%,
       fill: cor-fundo-caixa,
       stroke: (left: 2pt + cor-primaria),
-      inset: (x: 3.5mm, y: 2.8mm),
+      inset: (x: 3.5mm, y: 2.6mm),
       radius: (right: 1.5mm),
-      above: 1.5mm,
-      below: 2.5mm,
+      above: 1.4mm,
+      below: 2.2mm,
     )[
       #if bloco.at("titulo", default: none) != none [
         #text(size: 8.5pt, weight: "semibold", fill: cor-primaria)[#bloco.titulo]
@@ -153,33 +198,67 @@
     block(
       width: 100%,
       fill: cor-fundo-caixa,
-      inset: (x: 3.5mm, y: 3mm),
+      inset: (x: 3.5mm, y: 2.8mm),
       radius: 1.5mm,
-      above: 1.5mm,
-      below: 2.5mm,
+      above: 1.4mm,
+      below: 2.2mm,
     )[
       #align(center)[
         #grid(
           columns: bloco.itens.len(),
           column-gutter: 2.5mm,
           ..bloco.itens.map(item => box(
-            width: 13mm,
+            width: 14mm,
             height: 9mm,
             fill: white,
             stroke: 0.7pt + cor-borda,
             radius: 1.2mm,
             align(center + horizon)[
-              #text(font: "IBM Plex Mono", size: 10.5pt, weight: "semibold")[#item]
+              #text(font: "IBM Plex Mono", size: 10pt, weight: "semibold")[#item]
             ],
           )),
         )
       ]
     ]
+  } else if tipo == "sequencias" {
+    block(
+      width: 100%,
+      fill: cor-fundo-caixa,
+      inset: (x: 3.5mm, y: 2.6mm),
+      radius: 1.5mm,
+      above: 1.4mm,
+      below: 2mm,
+    )[
+      #stack(
+        dir: ttb,
+        spacing: 2.2mm,
+        ..bloco.linhas.map(linha => grid(
+          columns: (auto, 1fr),
+          column-gutter: 2.5mm,
+          align: (horizon, center + horizon),
+          text(size: 8.5pt, weight: "semibold", fill: cor-primaria)[#linha.rotulo],
+          grid(
+            columns: linha.itens.len(),
+            column-gutter: 2mm,
+            ..linha.itens.map(item => box(
+              width: 14.5mm,
+              height: 8mm,
+              fill: white,
+              stroke: 0.7pt + cor-borda,
+              radius: 1.2mm,
+              align(center + horizon)[
+                #text(font: "IBM Plex Mono", size: 9.5pt, weight: "semibold")[#item]
+              ],
+            )),
+          ),
+        )),
+      )
+    ]
   } else if tipo == "tabela" {
-    block(width: 100%, above: 1.5mm, below: 2.5mm)[
+    block(width: 100%, above: 1.4mm, below: 2.2mm)[
       #table(
         columns: bloco.colunas.map(_ => 1fr),
-        inset: (x: 2.5mm, y: 2mm),
+        inset: (x: 2.4mm, y: 1.9mm),
         stroke: 0.5pt + cor-borda,
         fill: (x, y) => if y == 0 { cor-fundo-caixa } else { white },
         ..bloco.colunas.map(c => text(size: 8.5pt, weight: "semibold", fill: cor-primaria)[#c]),
@@ -190,15 +269,15 @@
     block(
       width: 100%,
       fill: cor-fundo-caixa,
-      inset: 3mm,
+      inset: 2.8mm,
       radius: 1.5mm,
-      above: 1.5mm,
-      below: 2.5mm,
+      above: 1.4mm,
+      below: 2.2mm,
     )[
       #align(center)[
         #table(
           columns: bloco.linhas.at(0).len(),
-          inset: (x: 3.5mm, y: 2mm),
+          inset: (x: 3.5mm, y: 1.8mm),
           stroke: 0.5pt + cor-borda,
           fill: white,
           align: center + horizon,
@@ -207,7 +286,7 @@
       ]
     ]
   } else if tipo == "cartoes" {
-    block(width: 100%, above: 1.5mm, below: 2.5mm)[
+    block(width: 100%, above: 1.4mm, below: 2.2mm)[
       #grid(
         columns: bloco.itens.len(),
         column-gutter: 2mm,
@@ -215,9 +294,34 @@
           width: 100%,
           fill: cor-fundo-caixa,
           stroke: 0.6pt + cor-borda,
-          inset: (x: 2mm, y: 2.2mm),
+          inset: (x: 1.8mm, y: 2.2mm),
           radius: 1.2mm,
           align(center + horizon)[#text(size: 9.2pt, weight: "medium")[#item]],
+        )),
+      )
+    ]
+  } else if tipo == "grupos" {
+    block(width: 100%, above: 1.4mm, below: 2mm)[
+      #stack(
+        dir: ttb,
+        spacing: 2mm,
+        ..bloco.conjuntos.map(conj => grid(
+          columns: (auto, 1fr),
+          column-gutter: 2mm,
+          align: (horizon, horizon),
+          text(size: 8.5pt, weight: "semibold", fill: cor-primaria)[#conj.rotulo],
+          grid(
+            columns: conj.itens.len(),
+            column-gutter: 1.6mm,
+            ..conj.itens.map(item => box(
+              width: 100%,
+              fill: cor-fundo-caixa,
+              stroke: 0.6pt + cor-borda,
+              inset: (x: 1.4mm, y: 1.9mm),
+              radius: 1.2mm,
+              align(center + horizon)[#text(size: 8.8pt, weight: "medium")[#item]],
+            )),
+          ),
         )),
       )
     ]
@@ -275,8 +379,8 @@
           #caixinha() #h(1mm) Cansativo
         ]
         #v(1mm)
-      #text(size: 8.5pt, fill: cor-suave)[Anotação livre:]
-      #pautas(linhas: 2, altura: 8mm)
+        #text(size: 8.2pt, fill: cor-suave)[Anotação livre:]
+        #pautas(linhas: 2, altura: 8mm)
       ],
       [
         #align(center)[
@@ -290,71 +394,115 @@
 }
 
 // =====================================================================
-// PÁGINA 1 — CAPA SEMANAL (ÍMPAR: lombada à esquerda)
+// PÁGINA 1 — CAPA SEMANAL EDITORIAL (ÍMPAR: lombada à esquerda)
 // =====================================================================
+#arte-topografica()
+
 #block(height: 100%, width: 100%)[
-  #v(4mm)
+  #v(2mm)
   #box(
     fill: cor-fundo-caixa,
     stroke: 0.6pt + cor-borda,
-    inset: (x: 3.5mm, y: 1.5mm),
+    inset: (x: 3.2mm, y: 1.4mm),
     radius: 1.2mm,
-    text(size: 8pt, weight: "semibold", tracking: 0.08em, fill: cor-primaria)[
+    text(size: 7.5pt, weight: "semibold", tracking: 0.09em, fill: cor-primaria)[
       #upper(semana.programa)
     ],
   )
 
-  #v(8mm)
-  #text(size: 10pt, weight: "semibold", tracking: 0.1em, fill: cor-secundaria)[
+  #v(7mm)
+  #text(size: 9.5pt, weight: "semibold", tracking: 0.14em, fill: cor-secundaria)[
     #upper(semana.titulo)
   ]
-  #v(1mm)
+  #v(1.2mm)
   #text(font: "IBM Plex Serif", size: 22pt, weight: "bold", fill: cor-tinta)[
     #semana.subtitulo
   ]
-  #v(3mm)
-  #line(length: 28mm, stroke: 2pt + cor-primaria)
+  #v(2.8mm)
+  #line(length: 26mm, stroke: 2pt + cor-primaria)
 
-  #v(5mm)
-  #set text(font: "IBM Plex Serif", size: 11pt, fill: cor-suave)
+  #if semana.at("destinataria", default: none) != none [
+    #v(3.8mm)
+    #text(size: 7.5pt, weight: "semibold", tracking: 0.12em, fill: cor-suave)[
+      PREPARADO PARA
+    ]
+    #v(-1.2mm)
+    #text(font: "IBM Plex Serif", size: 14.5pt, weight: "semibold", fill: cor-primaria)[
+      #semana.destinataria
+    ]
+  ]
+
+  #v(4mm)
+  #set text(font: "IBM Plex Serif", size: 10.4pt, fill: cor-suave)
+  #set par(leading: 0.65em)
   #semana.mensagem_capa
 
-  #v(6mm)
+  #v(4.2mm)
   #block(
     width: 100%,
     fill: cor-fundo-caixa,
     stroke: (left: 2.5pt + cor-primaria),
-    inset: (x: 4mm, y: 3.5mm),
+    inset: (x: 4mm, y: 3.2mm),
     radius: (right: 1.5mm),
   )[
-    #text(font: "IBM Plex Sans", size: 8pt, weight: "semibold", tracking: 0.06em, fill: cor-primaria)[
-      HORIZONTE 2027 · FIO CONDUTOR
+    #text(font: "IBM Plex Sans", size: 7.5pt, weight: "semibold", tracking: 0.08em, fill: cor-primaria)[
+      HORIZONTE 2027 · RUMO ÀS PROVAS
     ]
-    #v(1.2mm)
-    #text(font: "IBM Plex Sans", size: 9.8pt, fill: cor-tinta)[
-      #semana.arco_narrativo
+    #v(2.2mm)
+    #grid(
+      columns: (1fr, auto, 1fr, auto, 1fr),
+      align: center + horizon,
+      column-gutter: 1mm,
+      [
+        #box(width: 2.4mm, height: 2.4mm, radius: 50%, fill: cor-primaria)
+        #v(0.8mm)
+        #text(font: "IBM Plex Sans", size: 8.2pt, weight: "semibold", fill: cor-tinta)[Golden Run]
+        #v(-1.2mm)
+        #text(font: "IBM Plex Sans", size: 7.2pt, fill: cor-suave)[11/05/2027]
+      ],
+      line(length: 6mm, stroke: 0.7pt + cor-borda),
+      [
+        #box(width: 2.2mm, height: 2.2mm, radius: 50%, stroke: 0.9pt + cor-primaria, fill: white)
+        #v(0.8mm)
+        #text(font: "IBM Plex Sans", size: 8.2pt, weight: "medium", fill: cor-tinta)[La Misión 35k]
+        #v(-1.2mm)
+        #text(font: "IBM Plex Sans", size: 7.2pt, fill: cor-suave)[13/08/2027]
+      ],
+      line(length: 6mm, stroke: 0.7pt + cor-borda),
+      [
+        #box(width: 2.2mm, height: 2.2mm, radius: 50%, stroke: 0.9pt + cor-primaria, fill: white)
+        #v(0.8mm)
+        #text(font: "IBM Plex Sans", size: 8.2pt, weight: "medium", fill: cor-tinta)[UTMB Paraty]
+        #v(-1.2mm)
+        #text(font: "IBM Plex Sans", size: 7.2pt, fill: cor-suave)[25/09/2027]
+      ],
+    )
+    #if semana.at("foco_semana", default: none) != none [
+      #v(2mm)
+      #line(length: 100%, stroke: 0.4pt + cor-borda)
+      #v(1.2mm)
+      #text(font: "IBM Plex Sans", size: 8.4pt, fill: cor-suave)[#semana.foco_semana]
     ]
   ]
 
   #v(1fr)
 
-  #text(font: "IBM Plex Sans", size: 8.5pt, weight: "semibold", tracking: 0.06em, fill: cor-primaria)[
+  #text(font: "IBM Plex Sans", size: 8pt, weight: "semibold", tracking: 0.08em, fill: cor-primaria)[
     REGISTRO DA SEMANA
   ]
-  #v(2.5mm)
+  #v(2mm)
   #grid(
     columns: (1fr, 1fr),
     column-gutter: 5mm,
-    row-gutter: 3.5mm,
-    text(font: "IBM Plex Sans", size: 9.5pt, fill: cor-suave)[Início: \_\_\_ / \_\_\_ / \_\_\_\_],
-    text(font: "IBM Plex Sans", size: 9.5pt, fill: cor-suave)[Conclusão: \_\_\_ / \_\_\_ / \_\_\_\_],
+    text(font: "IBM Plex Sans", size: 9.2pt, fill: cor-suave)[Início: \_\_\_ / \_\_\_ / \_\_\_\_],
+    text(font: "IBM Plex Sans", size: 9.2pt, fill: cor-suave)[Conclusão: \_\_\_ / \_\_\_ / \_\_\_\_],
   )
 
-  #v(5mm)
-  #text(font: "IBM Plex Sans", size: 8.5pt, weight: "semibold", tracking: 0.06em, fill: cor-primaria)[
+  #v(4.2mm)
+  #text(font: "IBM Plex Sans", size: 8pt, weight: "semibold", tracking: 0.08em, fill: cor-primaria)[
     MEU RITMO (SEGUNDA A SEXTA)
   ]
-  #v(2mm)
+  #v(1.8mm)
   #grid(
     columns: (1fr, 1fr, 1fr, 1fr, 1fr),
     column-gutter: 2mm,
@@ -362,18 +510,18 @@
       width: 100%,
       stroke: 0.6pt + cor-borda,
       radius: 1.2mm,
-      inset: (y: 2.5mm, x: 1.5mm),
+      inset: (y: 2.2mm, x: 1.5mm),
       align(center)[
         #text(font: "IBM Plex Sans", size: 7.5pt, weight: "semibold", fill: cor-suave)[#upper(d.dia_curto)]
-        #v(1.8mm)
+        #v(1.6mm)
         #caixinha()
       ],
     )),
   )
 
-  #v(5mm)
+  #v(4mm)
   #align(center)[
-    #text(font: "IBM Plex Sans", size: 8pt, fill: cor-suave)[
+    #text(font: "IBM Plex Sans", size: 7.8pt, fill: cor-suave)[
       Sem cronômetro · 10 a 15 minutos por dia · Feito para escrever à mão
     ]
   ]
@@ -477,26 +625,26 @@
   #v(1.5mm)
   #line(length: 100%, stroke: 0.8pt + cor-primaria)
 
-  #v(4mm)
+  #v(3.5mm)
   #text(size: 10pt)[
-    Você concluiu mais uma semana de cuidado com a sua mente. Antes de guardar este caderno, registre com calma suas impressões para calibrarmos a próxima semana:
+    Mais uma semana concluída no seu ritmo. Antes de guardar este caderno, anote com calma suas impressões para afinarmos juntos a próxima semana:
   ]
 
-  #v(4mm)
+  #v(3.5mm)
   #text(size: 9.8pt, weight: "semibold", fill: cor-primaria)[
     1. O que você mais gostou de fazer esta semana?
   ]
   #pautas(linhas: 3, altura: 8.5mm)
 
-  #v(2.5mm)
+  #v(2mm)
   #text(size: 9.8pt, weight: "semibold", fill: cor-primaria)[
-    2. Alguma atividade pareceu fácil demais ou cansativa demais?
+    2. Alguma atividade pareceu leve demais ou cansativa demais?
   ]
   #pautas(linhas: 3, altura: 8.5mm)
 
-  #v(2.5mm)
+  #v(2mm)
   #text(size: 9.8pt, weight: "semibold", fill: cor-primaria)[
-    3. Uma observação ou conquista da semana (nos treinos ou no dia a dia):
+    3. Uma pequena conquista ou detalhe que chamou sua atenção esta semana:
   ]
   #pautas(linhas: 3, altura: 8.5mm)
 

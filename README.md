@@ -46,6 +46,10 @@ Basta cortar o maço ao meio na linha central e colocar a **pilha esquerda sobre
 2. Copie `.env.example` para `.env` e ajuste `SITE_BASE_URL` com a URL do seu GitHub Pages.
 3. Gere os PDFs de uma semana (A5 sequencial + A4 *cut-and-stack* pronto para impressão):
    ```bash
-   .venv/bin/python scripts/build_week.py content/semana-00-teste-impressao.yaml
+   .venv/bin/python scripts/build_week.py content/semana-01.yaml
    ```
    *(Se a impressora exigir virada na borda longa em vez da borda curta, adicione `--duplex long`.)*
+4. Atualize o site estático do solucionário online em `docs/` (GitHub Pages):
+   ```bash
+   .venv/bin/python scripts/build_site.py
+   ```

@@ -1,0 +1,408 @@
+slug: semana-01
+programa: Caderno de Estímulo Cognitivo · Piloto A5
+titulo: Semana 01
+subtitulo: Acolhimento e Constância
+destinataria: Lande Mira
+mensagem_capa: >
+  Bem-vinda ao seu caderno diário. Esta primeira semana foi pensada para ser
+  leve e prazerosa: 10 a 15 minutos por dia, sem pressa e sem cronômetro, para
+  despertar a atenção aos detalhes e retomar o gosto de pensar no papel.
+foco_semana: "Foco da fase inicial: ritmo de rua, tempo, hidratação e atenção ao cotidiano."
+
+dias:
+  # ===================================================================
+  # DIA 1 — SEGUNDA-FEIRA
+  # ===================================================================
+  - numero: 1
+    dia_semana: Segunda-feira
+    dia_curto: Seg
+    titulo: Mochila Pronta e Ritmo de Chegada
+    aquecimento:
+      titulo: Olho Vivo
+      duracao: 2–3 min
+      enunciado: >
+        Antes de sair para um treino longo na trilha, confira a lista de itens
+        obrigatórios abaixo. Um item apareceu repetido por engano e um item
+        essencial para hidratação ficou de fora.
+      visual:
+        tipo: checklist
+        titulo: Conferência da mochila de trilha
+        itens:
+          - Apito de emergência
+          - Corta-vento leve
+          - Lanterna frontal
+          - Manta térmica
+          - Corta-vento leve
+          - Documento com foto
+      pergunta: "Qual item está repetido e o que você acrescentaria para hidratação?"
+      linhas: 2
+    leitura:
+      titulo: Leitura e Escrita Guiada
+      duracao: 5–6 min
+      titulo_texto: "O segredo do treino progressivo"
+      texto: >
+        No treino progressivo, a primeira parte costuma parecer fácil demais — e é exatamente
+        essa a ideia. Começar em ritmo confortável aquece as articulações, organiza a respiração
+        e guarda energia para os quilômetros finais, quando o passo sobe aos poucos. Quem larga
+        rápido demais sente o cansaço cedo e perde a chance de terminar forte. Na corrida e na
+        rotina, controlar a pressa no início quase sempre rende um final muito mais prazeroso.
+      perguntas:
+        - enunciado: "Segundo o texto, por que a primeira parte do treino progressivo deve ser confortável?"
+          linhas: 2
+        - enunciado: "Em qual momento do seu dia começar sem pressa também faz diferença?"
+          linhas: 2
+    raciocinio:
+      titulo: Na Ponta do Lápis
+      duracao: 5–6 min
+      contexto: >
+        Você e seu marido combinaram um treino de rua pela manhã: 10 minutos de aquecimento
+        caminhando, 35 minutos de corrida leve e 10 minutos de alongamento na volta à calma.
+      itens:
+        - rotulo: "a)"
+          enunciado: "Qual será a duração total do treino, em minutos?"
+          linhas: 2
+        - rotulo: "b)"
+          enunciado: "Se vocês saírem de casa às 6h25, a que horas terminarão o alongamento?"
+          caixa_rascunho: true
+          altura_caixa_mm: 24
+          linhas: 2
+    solucionario:
+      aquecimento:
+        resposta: "Item repetido: Corta-vento leve. Falta para hidratação: garrafa/flask de água, reservatório ou mochila de hidratação."
+        comentario: >
+          Na correria de conferir uma lista curta, o olho tende a “passar por cima” de
+          itens parecidos. Ler cada linha com calma ajuda a perceber tanto o que sobrou
+          quanto o que faltou.
+      leitura:
+        - pergunta: "1. Por que a primeira parte deve ser confortável?"
+          pontos_chave:
+            - "Aquece as articulações e organiza a respiração."
+            - "Guarda energia para acelerar nos quilômetros finais e terminar bem."
+          comentario: "Se a sua resposta trouxe a ideia de aquecer o corpo e poupar energia para o final, está excelente!"
+        - pergunta: "2. Momento do dia em que começar sem pressa faz diferença (questão aberta)"
+          pontos_chave:
+            - "Qualquer exemplo concreto do cotidiano (café da manhã, saída para o treino, preparo do almoço, leitura)."
+            - "Frase completa escrita com clareza."
+          comentario: "Aqui não existe resposta única — o objetivo é conectar a leitura à sua própria experiência."
+      raciocinio:
+        - rotulo: "a)"
+          resposta: "55 minutos."
+          comentario: "Somamos as três etapas: 10 + 35 + 10 = 55 minutos."
+        - rotulo: "b)"
+          resposta: "7h20."
+          comentario: >
+            Dois jeitos fáceis de calcular de cabeça:
+            (1) De 6h25 até 7h00 são 35 minutos; como faltam 20 minutos para completar 55, chegamos em 7h20.
+            (2) Como 55 minutos é quase 1 hora (faltam só 5 minutos), basta somar 1 hora (7h25) e tirar 5 minutos → 7h20!
+
+  # ===================================================================
+  # DIA 2 — TERÇA-FEIRA
+  # ===================================================================
+  - numero: 2
+    dia_semana: Terça-feira
+    dia_curto: Ter
+    titulo: Padrões, Regulamento e Manhã Organizada
+    aquecimento:
+      titulo: Olho Vivo
+      duracao: 2–3 min
+      enunciado: "Descubra o padrão de cada sequência abaixo e complete o último quadro:"
+      visual:
+        tipo: sequencias
+        linhas:
+          - rotulo: "A)"
+            itens: ["6", "11", "16", "21", "26", "?"]
+          - rotulo: "B)"
+            itens: ["7h00", "7h20", "7h40", "8h00", "?"]
+      pergunta: "Escreva os dois valores que completam as sequências A e B:"
+      linhas: 2
+    leitura:
+      titulo: Leitura e Escrita Guiada
+      duracao: 5–6 min
+      titulo_texto: "Aviso da retirada de kits"
+      texto: >
+        A retirada do kit da prova de rua acontecerá na sexta-feira, das 10h às 20h, e no
+        sábado, das 9h às 16h, no ginásio municipal. Para retirar o número de peito e o chip,
+        basta apresentar documento oficial com foto. Caso outra pessoa faça a retirada por você,
+        ela precisará levar uma cópia do seu documento e um bilhete simples assinado por você
+        autorizando a entrega. Não haverá retirada de kits no domingo, dia da largada.
+      perguntas:
+        - enunciado: "Em uma frase curta, o que outra pessoa precisa levar para retirar o kit no seu lugar?"
+          linhas: 2
+        - enunciado: "Quem deixar para buscar o kit no domingo de manhã conseguirá retirar o chip? Por quê?"
+          linhas: 2
+    raciocinio:
+      titulo: Na Ponta do Lápis
+      duracao: 5–6 min
+      contexto: >
+        Na quarta-feira de manhã você tem três compromissos: treino de força (50 min),
+        passar na feira (35 min) e tomar café com calma em casa (25 min). O almoço será às 12h00.
+      itens:
+        - rotulo: "a)"
+          enunciado: "Quanto tempo os três compromissos somam juntos (em horas e minutos)?"
+          caixa_rascunho: true
+          altura_caixa_mm: 22
+          linhas: 2
+        - rotulo: "b)"
+          enunciado: "Começando às 8h30, em que ordem e horários você prefere encaixar os três até o meio-dia?"
+          linhas: 3
+    solucionario:
+      aquecimento:
+        resposta: "A) 31 · B) 8h20."
+        comentario: >
+          Na sequência A, cada número aumenta de 5 em 5 (26 + 5 = 31).
+          Na sequência B, os horários avançam de 20 em 20 minutos (8h00 + 20 min = 8h20).
+      leitura:
+        - pergunta: "1. Resumo em 1 frase sobre retirada por terceiros"
+          pontos_chave:
+            - "Mencionar a cópia do documento da atleta inscrita."
+            - "Mencionar o bilhete simples assinado autorizando a retirada."
+          comentario: "Exemplo de boa frase: “Precisa levar uma cópia do meu documento e um bilhete assinado por mim autorizando a retirada.”"
+        - pergunta: "2. Retirada no domingo"
+          pontos_chave:
+            - "Responder claramente que não conseguirá."
+            - "Justificar com a última frase do aviso: não há entrega de kits no domingo (somente sexta e sábado)."
+          comentario: "Essa pergunta treina a leitura atenta até o ponto final — onde costumam ficar os avisos mais importantes!"
+      raciocinio:
+        - rotulo: "a)"
+          resposta: "1 hora e 50 minutos (110 minutos)."
+          comentario: >
+            Um atalho bem prático: juntar primeiro 35 + 25 = 60 minutos (1 hora exata).
+            Depois somar os 50 minutos do treino de força → 1h50.
+        - rotulo: "b)"
+          resposta: "Organização pessoal (aberta), sobrando 1h40 de folga até 12h00."
+          pontos_chave:
+            - "Os três compromissos (50 min, 35 min e 25 min) estão distribuídos entre 8h30 e 12h00 sem sobreposição."
+            - "De 8h30 às 12h00 há 3h30 disponíveis; após 1h50 de atividades, restam 1h40 para deslocamentos e descanso."
+          comentario: "Exemplo possível: 8h30–9h20 treino de força, 9h40–10h05 café com calma, 10h20–10h55 feira (livre a partir de 11h)."
+
+  # ===================================================================
+  # DIA 3 — QUARTA-FEIRA
+  # ===================================================================
+  - numero: 3
+    dia_semana: Quarta-feira
+    dia_curto: Qua
+    titulo: Detalhes do Bairro e Escolhas no Mercado
+    aquecimento:
+      titulo: Olho Vivo
+      duracao: 2–3 min
+      enunciado: "Em cada grupo abaixo, uma palavra não combina com as demais. Encontre as duas intrusas:"
+      visual:
+        tipo: grupos
+        conjuntos:
+          - rotulo: "A)"
+            itens: ["Tênis", "Viseira", "Meia", "Garrafa", "Panela"]
+          - rotulo: "B)"
+            itens: ["Alecrim", "Manjericão", "Orégano", "Hortelã", "Caderno"]
+      pergunta: "Escreva qual palavra saiu em cada grupo e o que une as outras quatro:"
+      linhas: 2
+    leitura:
+      titulo: Leitura e Escrita Guiada
+      duracao: 5–6 min
+      titulo_texto: "O bairro antes das sete"
+      texto: >
+        Quem sai para caminhar ou correr antes das sete da manhã conhece uma cidade diferente.
+        A padaria acende as luzes antes de abrir a porta, o cheiro de pão quente alcança a
+        esquina e o silêncio permite ouvir pássaros que desaparecem quando o trânsito acorda.
+        Mesmo passando pela mesma rua todos os dias, sempre há um jardim florindo ou um detalhe
+        numa fachada que só aparece para quem está olhando para fora — e não para a tela do celular.
+      perguntas:
+        - enunciado: "Cite dois sinais da manhã mencionados na crônica."
+          linhas: 2
+        - enunciado: "Qual detalhe do seu bairro ou da sua rota de treino você mais gosta de notar?"
+          linhas: 2
+    raciocinio:
+      titulo: Na Ponta do Lápis
+      duracao: 5–6 min
+      contexto: >
+        No mercado, a mesma aveia em flocos aparece em duas embalagens diferentes:
+      visual:
+        tipo: tabela
+        colunas: ["Opção", "Peso", "Preço"]
+        linhas:
+          - ["Embalagem A", "250 g", "R$ 6,50"]
+          - ["Embalagem B", "500 g", "R$ 11,80"]
+      itens:
+        - rotulo: "a)"
+          enunciado: "Quanto custariam dois pacotes da Embalagem A (para somar 500 g)?"
+          linhas: 2
+        - rotulo: "b)"
+          enunciado: "Qual opção compensa mais e qual é a economia? Se pagar essa opção com R$ 20,00, qual será o troco?"
+          caixa_rascunho: true
+          altura_caixa_mm: 22
+          linhas: 2
+    solucionario:
+      aquecimento:
+        resposta: "A) Panela (os demais são itens de corrida/treino) · B) Caderno (os demais são ervas/temperos)."
+        comentario: "Categorizar objetos rapidamente exercita a flexibilidade mental e a organização de conceitos."
+      leitura:
+        - pergunta: "1. Dois sinais da manhã mencionados na crônica"
+          pontos_chave:
+            - "Qualquer dois destes: luzes da padaria acendendo, cheiro de pão quente na esquina, silêncio/canto dos pássaros, jardim florindo."
+          comentario: "Ótimo se você recuperou os detalhes direto do texto sem precisar reler tudo."
+        - pergunta: "2. Detalhe do seu bairro ou rota de treino (questão aberta)"
+          pontos_chave:
+            - "Observação pessoal e concreta (uma árvore, um café, a luz do sol, o movimento da rua)."
+          comentario: "Trazer o olhar para o mundo real é um dos melhores antídotos contra o excesso de telas."
+      raciocinio:
+        - rotulo: "a)"
+          resposta: "R$ 13,00."
+          comentario: "6,50 + 6,50 = 13,00 (ou 6 + 6 = 12 e 0,50 + 0,50 = 1 → 13 reais)."
+        - rotulo: "b)"
+          resposta: "Embalagem B compensa mais; economia de R$ 1,20; troco de R$ 8,20."
+          comentario: >
+            Economia: de R$ 11,80 para R$ 13,00 faltam R$ 1,20 (R$ 0,20 até 12,00 + R$ 1,00 até 13,00).
+            Troco de R$ 20,00: de 11,80 até 12,00 são R$ 0,20; de 12,00 até 20,00 são R$ 8,00 → R$ 8,20.
+
+  # ===================================================================
+  # DIA 4 — QUINTA-FEIRA
+  # ===================================================================
+  - numero: 4
+    dia_semana: Quinta-feira
+    dia_curto: Qui
+    titulo: Olhar na Grade, Clima e Ritmo na Rua
+    aquecimento:
+      titulo: Olho Vivo
+      duracao: 2–3 min
+      enunciado: >
+        Conte quantas vezes a letra R aparece na grade abaixo. Tente fazer a primeira
+        contagem apenas com os olhos e depois confira marcando suavemente com o lápis:
+      visual:
+        tipo: grade
+        linhas:
+          - ["R", "P", "B", "R", "K", "P"]
+          - ["B", "R", "P", "K", "R", "B"]
+          - ["P", "K", "R", "B", "P", "R"]
+      pergunta: "Total de letras R encontradas:"
+      linhas: 1
+    leitura:
+      titulo: Leitura e Escrita Guiada
+      duracao: 5–6 min
+      visual:
+        tipo: tabela
+        colunas: ["Horário", "Temperatura", "Chuva", "Vento"]
+        linhas:
+          - ["06h00", "17 °C", "10%", "Fraco"]
+          - ["09h00", "22 °C", "20%", "Moderado"]
+          - ["12h00", "27 °C", "65%", "Moderado"]
+          - ["15h00", "24 °C", "80%", "Forte"]
+      perguntas:
+        - enunciado: "Qual horário da tabela parece mais favorável para correr ao ar livre? Explique em 1 frase."
+          linhas: 2
+        - enunciado: "Qual é a diferença de temperatura entre 06h00 e 12h00, e qual horário tem maior chance de chuva?"
+          linhas: 2
+    raciocinio:
+      titulo: Na Ponta do Lápis
+      duracao: 5–6 min
+      contexto: >
+        Em um treino leve de rua de 6 km (pensando na constância para a Asics Golden Run),
+        você manteve o ritmo constante de 7 minutos por quilômetro.
+      itens:
+        - rotulo: "a)"
+          enunciado: "Quantos minutos você passou correndo nos 6 km?"
+          linhas: 2
+        - rotulo: "b)"
+          enunciado: "Na metade do percurso você fez uma pausa de 3 minutos para beber água. Se largou às 7h15, a que horas terminou o treino?"
+          caixa_rascunho: true
+          altura_caixa_mm: 24
+          linhas: 2
+    solucionario:
+      aquecimento:
+        resposta: "6 letras R."
+        comentario: >
+          Há exatamente 2 letras R em cada linha:
+          Linha 1 (1ª e 4ª posições), Linha 2 (2ª e 5ª posições) e Linha 3 (3ª e 6ª posições).
+          Varrer linha por linha da esquerda para a direita evita perder letras parecidas como P e B.
+      leitura:
+        - pergunta: "1. Horário mais favorável para correr"
+          pontos_chave:
+            - "06h00 é o mais indicado (temperatura mais amena de 17 °C, menor chance de chuva 10% e vento fraco)."
+            - "Se escolheu 09h00 justificando preferir um pouco mais de calor com chuva ainda baixa (20%), também é uma leitura coerente da tabela."
+          comentario: "Cruzar mais de uma coluna (temperatura + chuva + vento) é o que torna a leitura de tabelas útil na vida real."
+        - pergunta: "2. Diferença de temperatura e maior chance de chuva"
+          pontos_chave:
+            - "Diferença entre 06h00 (17 °C) e 12h00 (27 °C): 10 °C."
+            - "Maior chance de chuva: 15h00 (80%)."
+          comentario: "Atenção ao fato de a questão ter duas partes — conferir se respondeu às duas é um ótimo hábito!"
+      raciocinio:
+        - rotulo: "a)"
+          resposta: "42 minutos."
+          comentario: "6 km × 7 min/km = 42 minutos correndo."
+        - rotulo: "b)"
+          resposta: "8h00 (duração total de 45 minutos)."
+          comentario: "Somando os 3 minutos de hidratação aos 42 minutos de corrida, temos 45 minutos totais. Largando às 7h15 + 45 min = 8h00 em ponto!"
+
+  # ===================================================================
+  # DIA 5 — SEXTA-FEIRA
+  # ===================================================================
+  - numero: 5
+    dia_semana: Sexta-feira
+    dia_curto: Sex
+    titulo: Memória, Pausa e Chegada da Semana
+    aquecimento:
+      titulo: Olho Vivo
+      duracao: 2–3 min
+      enunciado: >
+        Leia com calma os cinco itens abaixo por cerca de 20 segundos. Em seguida,
+        cubra os cartões com a mão e escreva nas linhas os itens de que você lembrar:
+      visual:
+        tipo: cartoes
+        itens: ["Maçã", "Boné", "Trilha", "Relógio", "Café"]
+      pergunta: "Escreva os itens lembrados (na ordem que vier à cabeça):"
+      linhas: 2
+    leitura:
+      titulo: Leitura e Escrita Guiada
+      duracao: 5–6 min
+      titulo_texto: "Pequenas pausas que constroem constância"
+      texto: >
+        Criar um hábito novo não exige dias perfeitos; exige apenas voltar no dia seguinte
+        com curiosidade. Escrever à mão por alguns minutos desacelera o pensamento, dá forma
+        às ideias e lembra a mente de que ela sabe sustentar a atenção sem pressa. Assim como
+        nos treinos que preparam o corpo mês após mês, é a soma dos dias simples que faz
+        a diferença no longo prazo.
+      perguntas:
+        - enunciado: "Escreva três pequenas coisas que você observou ao seu redor nesta semana (em casa, na rua ou nos treinos):"
+          linhas: 4
+    raciocinio:
+      titulo: Na Ponta do Lápis
+      duracao: 5–6 min
+      contexto: >
+        Quatro amigas (Ana, Bia, Carla e Diana) correram juntas uma prova de 5 km.
+        Use as pistas abaixo para descobrir a ordem de chegada:
+      visual:
+        tipo: checklist
+        titulo: Pistas da chegada
+        itens:
+          - "Ana chegou em primeiro lugar."
+          - "Bia chegou antes de Carla."
+          - "Diana chegou logo depois de Carla."
+          - "Ninguém empatou."
+      itens:
+        - rotulo: "a)"
+          enunciado: "Escreva a ordem completa de chegada (do 1º ao 4º lugar):"
+          linhas: 2
+        - rotulo: "b)"
+          enunciado: "Quem cruzou a linha de chegada em terceiro lugar?"
+          linhas: 2
+    solucionario:
+      aquecimento:
+        resposta: "Os 5 itens são: Maçã, Boné, Trilha, Relógio e Café."
+        comentario: >
+          Dica gostosa para as próximas semanas: quando quiser guardar uma lista curta na
+          memória, imagine uma pequena cena ligando os itens — por exemplo, “colocar o boné,
+          olhar o relógio, tomar um café e comer uma maçã antes de ir para a trilha”.
+      leitura:
+        - pergunta: "Três pequenas coisas observadas esta semana (escrita livre)"
+          pontos_chave:
+            - "Três registros concretos do que chamou sua atenção ao longo da semana."
+            - "Não precisa ser nada grandioso — o valor está em notar e colocar em palavras."
+          comentario: "Parabéns por fechar os 5 dias da Semana 1! Aproveite a página seguinte para anotar o balanço da semana."
+      raciocinio:
+        - rotulo: "a)"
+          resposta: "1º Ana, 2º Bia, 3º Carla, 4º Diana."
+          comentario: >
+            Passo a passo: Ana já é a 1ª colocada. Como Diana chegou logo depois de Carla,
+            as duas formam o par “Carla → Diana”. E como Bia chegou antes de Carla, Bia fica
+            em 2º, seguida por Carla (3º) e Diana (4º).
+        - rotulo: "b)"
+          resposta: "Carla."
+          comentario: "Olhando a ordem final (Ana, Bia, Carla, Diana), Carla ocupou o 3º lugar."
